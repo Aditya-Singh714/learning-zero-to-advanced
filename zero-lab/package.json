@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node index.js",
-    "plan": "node week-plan.js"
+    "plan": "node week-plan.js",
+    "functions": "node functions.js"
   },
   "keywords": [],
   "author": "",
