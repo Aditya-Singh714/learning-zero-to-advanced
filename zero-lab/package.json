@@ -8,7 +8,9 @@
     "start": "node index.js",
     "plan": "node week-plan.js",
     "functions": "node functions.js",
-    "destructuring": "node destructuring.js"
+    "destructuring": "node destructuring.js",
+    "async": "node async.js",
+    "todos": "node todos.js"
   },
   "keywords": [],
   "author": "",
