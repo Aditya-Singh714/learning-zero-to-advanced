@@ -33,8 +33,13 @@ const todos = await getTodos();
 console.log(todos);
 
 const items = [1, 2, 3];
-items.forEach(async (n) => {
-  await wait(1000);
-  console.log(n);
-});
-console.log("Done");
+
+async function run() {
+  for (const n of items) {
+    await wait(1000);
+    console.log(n);
+  }
+  console.log("Done");
+}
+
+run();
