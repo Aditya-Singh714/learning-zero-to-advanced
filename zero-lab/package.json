@@ -10,7 +10,8 @@
     "functions": "node functions.js",
     "destructuring": "node destructuring.js",
     "async": "node async.js",
-    "todos": "node todos.js"
+    "todos": "node todos.js",
+    "todo-app": "node todo-app.js"
   },
   "keywords": [],
   "author": "",
