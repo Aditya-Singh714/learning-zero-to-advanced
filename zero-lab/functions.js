@@ -10,13 +10,13 @@ const weekPlan = [
   { week: 5, focus: "React Basics" },
   { week: 6, focus: "State Management" },
   { week: 7, focus: "Routing in React" },
-  { week: 8, focus: "Advanced React Patterns" }
+  { week: 8, focus: "Advanced React Patterns" },
 ];
 
 const longFocusItems = weekPlan.filter(isLongFocus);
 
 const result = longFocusItems.map(
-  (item) => `Week ${item.week} (${item.focus.length} chars)`
+  (item) => `Week ${item.week} (${item.focus.length} chars)`,
 );
 
 console.log(result);

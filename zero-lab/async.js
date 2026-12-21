@@ -14,7 +14,7 @@ console.log("This prints before 'Five second later'");
 async function getTodos() {
   try {
     const response = await fetch(
-      "https://jsonplaceholder.typicode.com/todos?_limit=3"
+      "https://jsonplaceholder.typicode.com/todos?_limit=3",
     );
 
     if (!response.ok) {

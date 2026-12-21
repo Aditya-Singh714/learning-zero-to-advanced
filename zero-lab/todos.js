@@ -1,7 +1,7 @@
 async function getTodos(limit) {
   try {
     const response = await fetch(
-      `https://jsonplaceholder.typicode.com/todos?_limit=${limit}`
+      `https://jsonplaceholder.typicode.com/todos?_limit=${limit}`,
     );
 
     if (!response.ok) {

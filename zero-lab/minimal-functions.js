@@ -24,5 +24,9 @@ const pending = weeks.filter((item) => !item.done);
 console.log(labels);
 console.log(pending);
 
-const double = (n) => { n * 2 };        // returns undefined
-const doubleOk = (n) => { return n * 2 }; // works
+const double = (n) => {
+  n * 2;
+}; // returns undefined
+const doubleOk = (n) => {
+  return n * 2;
+}; // works

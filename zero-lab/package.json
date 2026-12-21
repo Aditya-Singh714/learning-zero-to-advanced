@@ -11,10 +11,18 @@
     "destructuring": "node destructuring.js",
     "async": "node async.js",
     "todos": "node todos.js",
-    "todo-app": "node todo-app.js"
+    "todo-app": "node todo-app.js",
+    "format": "prettier --write \"*.js\"",
+    "lint": "eslint ."
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3"
+  }
 }
